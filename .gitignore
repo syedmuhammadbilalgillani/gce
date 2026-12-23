@@ -38,7 +38,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-config.bat
 
 
 # Local env files (keep .env.example committed)
